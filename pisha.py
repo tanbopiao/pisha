@@ -402,8 +402,11 @@ def serve_stdio():
             continue
         out = handle(req)
         if out is not None:
-            sys.stdout.write(json.dumps(out, ensure_ascii=False) + "\n")
-            sys.stdout.flush()
+            try:
+                sys.stdout.write(json.dumps(out, ensure_ascii=False) + "\n")
+                sys.stdout.flush()
+            except BrokenPipeError:
+                break  # 客户端已断开，静默退出
 
 
 # ---------- CLI ----------
