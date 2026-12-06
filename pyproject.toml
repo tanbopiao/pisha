@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pisha"
+version = "0.1.0"
+description = "披沙 pisha — 轻量网络检索 MCP 服务器：纯标准库零依赖，六工具代理 Tavily API（search/extract/crawl/map/research/feedback）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["search", "web-search", "llm", "mcp", "tavily", "yuanshu"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+
+[project.urls]
+Homepage = "https://gitcode.com/zongyuangen/pisha"
+Repository = "https://github.com/tanbopiao/pisha"
+
+[project.scripts]
+pisha = "pisha.core:main"
+pisha-mcp = "pisha.mcp:main"
+
+[tool.setuptools]
+packages = ["pisha"]
