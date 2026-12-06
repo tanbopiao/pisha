@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/pisha",
+  "title": "披沙 pisha",
+  "description": "Lightweight web search MCP: six tools (search/extract/crawl/map/research/feedback) proxying the Tavily API, pure stdlib.",
+  "version": "0.1.0",
+  "websiteUrl": "https://gitcode.com/zongyuangen/pisha",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "pisha",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/pisha",
+    "source": "github"
+  }
+}
