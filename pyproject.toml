@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pisha"
-version = "0.1.0"
+version = "0.1.1"
 description = "披沙 pisha — 轻量网络检索 MCP 服务器：纯标准库零依赖，六工具代理 Tavily API（search/extract/crawl/map/research/feedback）"
 readme = "README.md"
 requires-python = ">=3.10"

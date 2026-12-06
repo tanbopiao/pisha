@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.tanbopiao/pisha -->
 # 披沙（pisha）
 
 > 铭文：**披沙拣金，有时获宝** ——《史通·直书》
