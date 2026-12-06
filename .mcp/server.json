@@ -3,13 +3,13 @@
   "name": "io.github.tanbopiao/pisha",
   "title": "披沙 pisha",
   "description": "Lightweight web search MCP: six tools proxying the Tavily API, pure stdlib.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://gitcode.com/zongyuangen/pisha",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "pisha",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       }
