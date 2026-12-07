@@ -1,6 +1,8 @@
 <!-- mcp-name: io.github.tanbopiao/pisha -->
 # 披沙（pisha）
 
+[中文](README.md) | English
+
 > 铭文：**披沙拣金，有时获宝** ——《史通·直书》
 > 网络检索就是在沙里拣金。
 
