@@ -72,6 +72,12 @@ reaching the same functionality and capability at an order-of-magnitude lower re
 
 MIT
 
+
+<!-- STAR:START -->
+---
+💡 If this tool is useful to you, a ⭐ on the repo helps other developers discover it.
+<!-- STAR:END -->
+
 <!-- PORTAL:START (auto portal links, do not remove) -->
 
 ---

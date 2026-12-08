@@ -74,6 +74,12 @@ TAVILY_API_KEY=tvly-xxx python3 pisha.py research "开放性问题" --model mini
 
 MIT
 
+
+<!-- STAR:START -->
+---
+💡 如果这个工具对你有用，欢迎给仓库点个 ⭐，让更多开发者找到它。
+<!-- STAR:END -->
+
 <!-- PORTAL:START (auto portal links, do not remove) -->
 
 ---
