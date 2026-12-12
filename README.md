@@ -6,6 +6,7 @@
 > 铭文：**披沙拣金，有时获宝** ——《史通·直书》
 > 网络检索就是在沙里拣金。
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 轻量网络检索 MCP 服务器：六个工具代理到 [Tavily API](https://docs.tavily.com)，
 单文件、纯 Python 标准库、零第三方依赖。
 
@@ -98,3 +99,15 @@ MIT
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is pisha?**
+披沙（pisha） (pisha) — 单文件、纯 Python 标准库、零第三方依赖。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
